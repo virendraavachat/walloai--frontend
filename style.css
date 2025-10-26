@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #0e1117;
+  color: #e6eaf0;
+  display: flex;
+  justify-content: center;
+  padding: 16px;
+}
+.app { width: 100%; max-width: 800px; }
+.header { text-align: center; margin-bottom: 20px; }
+textarea {
+  width: 100%; min-height: 100px; background: #151a21;
+  color: white; border: 1px solid #222; border-radius: 8px;
+  padding: 10px; resize: vertical;
+}
+.controls { display: flex; gap: 8px; margin-top: 8px; }
+select, button {
+  flex: 1; padding: 10px; border-radius: 8px; border: none;
+}
+button { background: #7c3aed; color: white; font-weight: 600; cursor: pointer; }
+.gallery { margin-top: 20px; display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 10px; }
+.gallery img { width: 100%; border-radius: 8px; }
